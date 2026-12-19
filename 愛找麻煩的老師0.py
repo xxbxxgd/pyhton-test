@@ -31,3 +31,13 @@ for i in range(N):
         print('Yes')
     else:
         print('No')
+
+
+#N =eval(input(''))
+#for i in range(N):
+#    L = input('').split(' ')
+#   LS =sorted(L)
+#   if LS ==L:
+#        print('Yes')
+#   else:
+#        print('NO')

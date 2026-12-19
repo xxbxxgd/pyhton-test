@@ -13,3 +13,6 @@
 #69997867   69997867: YES
 #123456789  123456789: NO
 
+N =eval(input(''))
+for i in range(N):
+    S = input('')

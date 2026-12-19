@@ -23,6 +23,6 @@ N =eval(input())
 
 for i in range(N):
     S =input('')
-    BOneS =BCOne(S)
-    iBoneS =int(BOneS,2)
+    RS =BCOne(S)
+    iBoneS =int(RS,2)
     print(f'{iBoneS+1:b}')

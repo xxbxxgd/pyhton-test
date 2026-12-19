@@ -26,3 +26,16 @@ for i in range(N):
     
     if len(CLS)==7:
         print('YES')
+
+#N= eval(input(''))
+#for i in range(N):
+#    S =input('').split(' ')
+#    LS=[]
+#   for s in S:
+#        if (s not in LS) and (int(s)>=1 and int(s)<=49):
+#           LS.append(s)
+#        else:
+#           print('NO')
+#
+#       if len(LS)==7:
+#          print('Yes')
