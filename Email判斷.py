@@ -18,17 +18,17 @@ while True:
     email = input().strip()
     if email == '0':
         break
-
+        
     # 找出 '@' 和 '.' 的索引位置（找不到會回傳 -1）
     A = email.find('@')
     POINT = email.find('.')
-
+    
     # 依序檢查題目的 4 個條件
     cond1 = (A != -1)           # 條件 1：必須包含 @
     cond2 = (POINT != -1)          # 條件 2：必須包含 .
     cond3 = (A > 0)             # 條件 3：@ 之前必須有文字或數字（索引大於 0）
     cond4 = (POINT > A)       # 條件 4：. 必須在 @ 之後
-
+    
     if cond1 and cond2 and cond3 and cond4:
         print("True")
     else:
