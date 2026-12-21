@@ -1,9 +1,11 @@
 N =eval(input(''))
 for i in range(N):
+    NOL =eval(input())
+    Target =eval(input())
     LS =input('').split(' ')
-    CT =0
-    for x in range(len(LS)):
-        SLS =len(LS[x])
-        if SLS >= 10:
-            CT+=1
-    print(CT)
+    for x in range(NOL-1):
+        for y in range(1,NOL):
+            CT =int(LS[x])+int(LS[y])
+            if CT == Target:
+                print(f'{x} {y}')
+                break
