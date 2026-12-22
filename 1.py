@@ -1,11 +1,21 @@
-N =eval(input(''))
+
+N =eval(input())
 for i in range(N):
-    NOL =eval(input())
-    Target =eval(input())
-    LS =input('').split(' ')
-    for x in range(NOL-1):
-        for y in range(1,NOL):
-            CT =int(LS[x])+int(LS[y])
-            if CT == Target:
-                print(f'{x} {y}')
+    p=[0]*101
+    for _ in range(2):
+        while True:
+            e,f =map(int, input().split())
+            p[e]+=f
+            if e ==0:
                 break
+    term =[]
+    for e in range(100,-1,-1):
+        if p[e]!=0:
+            if e ==0:
+                term.append(f'{p[e]}')
+            else:
+                term.append(f'{p[e]}x^{e}')
+    print('+'.join(term) if term else '0')
+
+        
+    
